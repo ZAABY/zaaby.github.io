@@ -134,6 +134,19 @@
   html{scroll-padding-top:128px}
   .hero .actions{display:grid;max-width:18rem;margin-inline:auto}
 }
+
+/* Decorative hero illustration; keep the existing single-column layout below desktop. */
+.hero-art{display:none}
+@media(min-width:1001px){
+  .hero{background:radial-gradient(ellipse at 65% 20%,#18274a 0%,#0d152a 43%,transparent 75%),radial-gradient(ellipse at bottom left,#17132d,transparent 35%)}
+  .hero-inner{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);align-items:center;gap:clamp(26px,4vw,62px);text-align:left;padding-block:clamp(60px,6.1vw,88px) clamp(46px,5vw,70px)}
+  .hero h1{font-size:clamp(53px,5.3vw,76px);margin-bottom:20px}
+  .hero .eyebrow,.hero .actions,.hero .social{justify-content:flex-start}
+  .hero .lede,.hero .intro p+p{text-wrap:pretty}
+  .hero .intro{margin-inline:0}
+  .hero-art{display:block;width:100%;min-width:0;user-select:none;pointer-events:none}
+  .hero-art svg{width:100%;height:auto}
+}
 </style>
 </head>
 <body id="top">
@@ -149,12 +162,70 @@
 <main id="main">
   <section class="hero" aria-labelledby="hero-heading">
     <div class="wrap hero-inner">
+      <div class="hero-copy">
       <p class="eyebrow"><span class="signal" aria-hidden="true"></span><span>Data Scientist · Data Analyst · AI/ML Engineer</span></p>
       <h1 id="hero-heading"><span>Zohaib</span> <span>Khalid</span></h1>
       <p class="lede">Open to full-time data and AI roles in Germany.</p>
       <div class="intro"><p>Two years benchmarking AI models at Turing, freelance LLM work at Toptal, and analytics at Bank of Punjab.</p><p>I build the test that says whether a number can be trusted, then write it down so someone else can re-run it.</p></div>
       <div class="actions"><a class="button primary" href="#experience">See my experience <span aria-hidden="true">↓</span></a><a class="button ghost" href="#projects">Project labs <span aria-hidden="true">↓</span></a></div>
       <div class="social"><a href="#about">About me</a><a href="#skills">Skills, and where I used them</a></div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 540 404" xmlns="http://www.w3.org/2000/svg" focusable="false">
+          <defs>
+            <radialGradient id="hero-art-halo">
+              <stop stop-color="#3b91ce" stop-opacity=".27"/><stop offset=".57" stop-color="#30569d" stop-opacity=".16"/><stop offset="1" stop-color="#13223f" stop-opacity="0"/>
+            </radialGradient>
+            <linearGradient id="hero-art-plane" x2="1" y2="1">
+              <stop stop-color="#253761"/><stop offset=".49" stop-color="#172a49"/><stop offset="1" stop-color="#122035"/>
+            </linearGradient>
+            <linearGradient id="hero-art-line" x2="1" y2=".8">
+              <stop stop-color="#b5a1ff"/><stop offset=".43" stop-color="#8af1ff"/><stop offset="1" stop-color="#6db9ff"/>
+            </linearGradient>
+            <linearGradient id="hero-art-edge" x2="1" y2="1">
+              <stop stop-color="#a28aff" stop-opacity=".66"/><stop offset=".53" stop-color="#74ccef" stop-opacity=".68"/><stop offset="1" stop-color="#4e82aa" stop-opacity=".48"/>
+            </linearGradient>
+            <filter id="hero-art-glow" x="-24%" y="-45%" width="148%" height="190%">
+              <feGaussianBlur stdDeviation="4"/>
+            </filter>
+          </defs>
+          <ellipse cx="270" cy="207" rx="267" ry="190" fill="url(#hero-art-halo)"/>
+          <g fill="none" stroke="#91baff" stroke-opacity=".20" stroke-width="1">
+            <path d="M57 79V59h20m385 0h20v20M57 327v20h20m385 0h20v-20"/>
+            <path d="M105 101h10m-5-5v10m321-3h10m-5-5v10M99 306h10m-5-5v10m338-8h10m-5-5v10"/>
+          </g>
+          <g fill="#9bbdf1" opacity=".43">
+            <circle cx="82" cy="120" r="1.8"/><circle cx="137" cy="69" r="1.3"/><circle cx="394" cy="72" r="1.4"/>
+            <circle cx="459" cy="265" r="1.6"/><circle cx="116" cy="278" r="1.5"/><circle cx="405" cy="327" r="1.6"/>
+          </g>
+          <g transform="translate(0 85)">
+            <polygon points="269,39 485,147 269,255 53,147" fill="#102237" fill-opacity=".66" stroke="#496b99" stroke-opacity=".54"/>
+            <path d="M293 51L77 159M245 51L461 159M317 63L101 171M221 63L437 171M341 75L125 183M197 75L413 183M365 87L149 195M173 87L389 195M389 99L173 207M149 99L365 207M413 111L197 219M125 111L341 219M437 123L221 231M101 123L317 231M461 135L245 243M77 135L293 243" fill="none" stroke="#5d7ba7" stroke-opacity=".14"/>
+          </g>
+          <g transform="translate(0 52)">
+            <polygon points="269,39 485,147 269,255 53,147" fill="#19263f" fill-opacity=".78" stroke="#6178ac" stroke-opacity=".58"/>
+            <path d="M293 51L77 159M245 51L461 159M317 63L101 171M221 63L437 171M341 75L125 183M197 75L413 183M365 87L149 195M173 87L389 195M389 99L173 207M149 99L365 207M413 111L197 219M125 111L341 219M437 123L221 231M101 123L317 231M461 135L245 243M77 135L293 243" fill="none" stroke="#6a86b6" stroke-opacity=".20"/>
+          </g>
+          <path d="M53 147v85m216 23v85m216-193v85" stroke="#81a3cb" stroke-opacity=".46" fill="none" stroke-dasharray="2 6"/>
+          <polygon points="269,39 485,147 269,255 53,147" fill="url(#hero-art-plane)" stroke="url(#hero-art-edge)" stroke-width="1.5"/>
+          <path d="M293 51L77 159M245 51L461 159M317 63L101 171M221 63L437 171M341 75L125 183M197 75L413 183M365 87L149 195M173 87L389 195M389 99L173 207M149 99L365 207M413 111L197 219M125 111L341 219M437 123L221 231M101 123L317 231M461 135L245 243M77 135L293 243" fill="none" stroke="#8caee8" stroke-opacity=".25"/>
+          <g fill="#90caff" fill-opacity=".13" stroke="#90caff" stroke-opacity=".24">
+            <polygon points="269,63 293,75 269,87 245,75"/><polygon points="293,75 317,87 293,99 269,87"/><polygon points="269,135 293,147 269,159 245,147"/><polygon points="293,147 317,159 293,171 269,159"/><polygon points="293,195 317,207 293,219 269,207"/><polygon points="269,207 293,219 269,231 245,219"/><polygon points="245,195 269,207 245,219 221,207"/><polygon points="269,111 293,123 269,135 245,123"/><polygon points="173,135 197,147 173,159 149,147"/><polygon points="341,123 365,135 341,147 317,135"/>
+          </g>
+          <g fill="#b0c8fb" opacity=".55">
+            <circle cx="269" cy="87" r="1.8"/><circle cx="341" cy="99" r="1.8"/><circle cx="413" cy="159" r="1.8"/><circle cx="149" cy="123" r="1.8"/><circle cx="293" cy="171" r="1.8"/><circle cx="317" cy="207" r="1.8"/><circle cx="125" cy="159" r="1.8"/><circle cx="269" cy="207" r="1.8"/><circle cx="269" cy="135" r="1.8"/><circle cx="317" cy="87" r="1.8"/><circle cx="221" cy="87" r="1.8"/><circle cx="197" cy="147" r="1.8"/><circle cx="269" cy="183" r="1.8"/><circle cx="245" cy="219" r="1.8"/>
+          </g>
+          <polyline points="149,99 197,123 149,147 221,183 317,135 365,159 413,135 461,159" fill="none" stroke="url(#hero-art-line)" stroke-width="9" opacity=".50" filter="url(#hero-art-glow)"/>
+          <polyline points="149,99 197,123 149,147 221,183 317,135 365,159 413,135 461,159" fill="none" stroke="url(#hero-art-line)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#14273d" stroke="#93e8ff" stroke-width="1.65">
+            <circle cx="197" cy="123" r="4"/><circle cx="149" cy="147" r="4"/><circle cx="221" cy="183" r="4"/><circle cx="317" cy="135" r="4"/><circle cx="365" cy="159" r="4"/><circle cx="413" cy="135" r="4"/>
+          </g>
+          <g fill="#caf8ff">
+            <circle cx="149" cy="99" r="4"/><circle cx="461" cy="159" r="4"/>
+          </g>
+          <circle cx="317" cy="135" r="9" fill="none" stroke="#b7f6ff" stroke-opacity=".78"/>
+        </svg>
+      </div>
     </div>
   </section>
   <dl class="wrap metrics" aria-label="Career highlights">
